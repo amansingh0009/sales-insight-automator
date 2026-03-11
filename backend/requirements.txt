@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pandas
+python-multipart
+pydantic
+email-validator
+python-dotenv
+requests
+flask-cors
+slowapi
